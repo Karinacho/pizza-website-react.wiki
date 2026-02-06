@@ -18,4 +18,55 @@
 * Users can edit cart items (toppings, quantity, crust type, size)
 * Users can remove items from cart
 * Cart persist on page refresh and during navigation
+4. Authentication
+* Users can sign up ( via email + password; or google)
+* Users can log in
+* Users can log out
+* Users can continue as a guest
+5. Checkout Flow
+* Users can enter delivery details (address, phone number)
+* Users can choose delivery or pickup
+* Users can select a payment method
+* Users can place order
+* Users can see order confirmation
+6. Order Tracking
+* Users can view order status (preparing, baking, out for delivery/ ready to pick up, delivered)
+* Users can view order history if logged in
+7. Payments ( Frontend side)
+* Users can enter payment info
+* Users can handle payment success/failure 
+* Users can retry payment
+* Users can see loading and error states
+8. Notifications & Feedback
+* Users can see validation errors
+* Users can see out-of-stock messages
+* Users can receive confirmation messages
+* Users can see success/error toasts
+9. Search & Filtering
+* Users can search pizza by name
+* Users can filter by type (vegetarian/ non-vegetarian), price, and popularity
+* Users can sort by price
+10. Real-time delivery Map tracking
+* User can see the delivery person’s live location on a map
+* Map updates in real time (every few seconds)
+* Users can see: restaurant location, delivery route, and delivery person marker
+* Users can open tracking link from order confirmation page.
+11. Dynamic Delivery Time Estimation
+* User sees estimated delivery time in minutes
+* ETA updates based on: time of day (lunch/dinner rush); distance; current order load; traffic conditions;
+
+Frontend does not compute ETA, it: consumes an ETA API, updates UI based on server signals
+12. AI Chatbot ( Order + Support)
+* Users can chat with AI assistant
+* Chatbot can: answer menu questions; suggest pizzas; track order status; help with issues (late delivery, wrong item)
+* Chat persists during session
+* Escalates to human support if needed
+
+
+ 
+
+
+
+
+
 
