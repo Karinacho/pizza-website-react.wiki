@@ -56,6 +56,7 @@
 * ETA updates based on: time of day (lunch/dinner rush); distance; current order load; traffic conditions;
 
 Frontend does not compute ETA, it: consumes an ETA API, updates UI based on server signals
+
 12. AI Chatbot ( Order + Support)
 * Users can chat with AI assistant
 * Chatbot can: answer menu questions; suggest pizzas; track order status; help with issues (late delivery, wrong item)
