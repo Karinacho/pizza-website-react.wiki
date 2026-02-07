@@ -63,6 +63,28 @@ Frontend does not compute ETA, it: consumes an ETA API, updates UI based on serv
 * Chat persists during session
 * Escalates to human support if needed
 
+### Non-Functional Requirements
+1. Performance
+* Initial page load ≤ 2 seconds on 4G networks
+* Menu page should render under 1 second
+* Map updates should feel real-time (≤ 2–3 sec latency)
+* lazy load: images, map SDK, AI chatbot widget
+* Avoid blocking the main thread during checkout and map updates
+
+2.Availability
+* Frontend should be usable 24/7
+* CDN-served static assets for high uptime
+
+3.Security
+* No sensitive data stored in frontend: (payment info, tokens)
+
+4.Usability & Accessibility
+* Responsive across: mobile, tablet, desktop
+* Accessible design
+* mobile-first
+
+
+
 
  
 
